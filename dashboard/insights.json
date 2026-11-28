@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-11-27T20:16:21.591Z",
+  "generatedAt": "2026-11-28T20:16:22.091Z",
   "note": "ブログ記事の自動作成が参照するデータ。検索キーワードと記事ごとの閲覧数のみ（費用・訪問者数の合計は dashboard/data.enc 側）",
   "gscRange": {
-    "start": "2026-10-30",
-    "end": "2026-11-26"
+    "start": "2026-10-31",
+    "end": "2026-11-27"
   },
   "searchQueries": [
     {
       "query": "みのる歯科",
       "clicks": 2,
-      "impressions": 53,
-      "position": 5.6
+      "impressions": 55,
+      "position": 5.5
     },
     {
       "query": "みのる歯科医院",
       "clicks": 2,
-      "impressions": 4,
-      "position": 6
+      "impressions": 5,
+      "position": 5
     },
     {
       "query": "東松山 歯医者",
       "clicks": 1,
-      "impressions": 20,
-      "position": 18.9
+      "impressions": 22,
+      "position": 17.4
     },
     {
       "query": "東松山市 歯科",
@@ -51,8 +51,8 @@
     {
       "query": "東松山 歯医者 ランキング",
       "clicks": 0,
-      "impressions": 6,
-      "position": 11.8
+      "impressions": 7,
+      "position": 11.7
     },
     {
       "query": "歯医者",
@@ -121,6 +121,12 @@
       "position": 38
     },
     {
+      "query": "パニック障害 歯医者",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 6
+    },
+    {
       "query": "今日やってる歯医者",
       "clicks": 0,
       "impressions": 2,
@@ -151,10 +157,10 @@
       "position": 1
     },
     {
-      "query": "歯を磨く",
+      "query": "歯",
       "clicks": 0,
       "impressions": 2,
-      "position": 58.5
+      "position": 4
     },
     {
       "query": "歯医者 高坂",
@@ -209,6 +215,12 @@
       "clicks": 0,
       "impressions": 1,
       "position": 55
+    },
+    {
+      "query": "歯を磨く",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 56
     },
     {
       "query": "歯ブラシ 使い方",
@@ -287,16 +299,23 @@
     {
       "page": "/",
       "title": null,
-      "clicks": 15,
-      "impressions": 284,
-      "position": 9.3
+      "clicks": 16,
+      "impressions": 304,
+      "position": 9
     },
     {
       "page": "/blog/proper-brushing/",
       "title": "正しい歯磨きの方法と注意点",
       "clicks": 0,
-      "impressions": 9,
-      "position": 39.4
+      "impressions": 8,
+      "position": 36.8
+    },
+    {
+      "page": "/blog/denture-chewing-power/",
+      "title": "入れ歯になると、どのくらい噛めなくなる？",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 3
     },
     {
       "page": "/blog/first-visit-questions/",
@@ -311,13 +330,6 @@
       "clicks": 0,
       "impressions": 5,
       "position": 5
-    },
-    {
-      "page": "/blog/denture-chewing-power/",
-      "title": "入れ歯になると、どのくらい噛めなくなる？",
-      "clicks": 0,
-      "impressions": 5,
-      "position": 3.2
     },
     {
       "page": "/blog.html",
