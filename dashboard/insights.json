@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-01T09:47:03.246Z",
+  "generatedAt": "2026-12-01T20:16:31.405Z",
   "note": "ブログ記事の自動作成が参照するデータ。検索キーワードと記事ごとの閲覧数のみ（費用・訪問者数の合計は dashboard/data.enc 側）",
   "gscRange": {
-    "start": "2026-11-02",
-    "end": "2026-11-29"
+    "start": "2026-11-03",
+    "end": "2026-11-30"
   },
   "searchQueries": [
     {
       "query": "みのる歯科",
       "clicks": 3,
-      "impressions": 63,
+      "impressions": 62,
       "position": 5.6
     },
     {
@@ -39,8 +39,8 @@
     {
       "query": "東松山市 歯医者",
       "clicks": 0,
-      "impressions": 21,
-      "position": 21
+      "impressions": 20,
+      "position": 20.3
     },
     {
       "query": "東松山 歯医者 ランキング 高 評価",
@@ -312,7 +312,7 @@
       "page": "/",
       "title": null,
       "clicks": 17,
-      "impressions": 332,
+      "impressions": 330,
       "position": 9.3
     },
     {
