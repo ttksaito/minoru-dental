@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "rangeDays": 90,
   "posts": [
     {
@@ -7,12 +7,12 @@
       "views": 8
     },
     {
-      "id": "best-brushing-timing",
+      "id": "regular-checkup",
       "views": 4
     },
     {
-      "id": "regular-checkup",
-      "views": 4
+      "id": "best-brushing-timing",
+      "views": 3
     },
     {
       "id": "first-visit-questions",
