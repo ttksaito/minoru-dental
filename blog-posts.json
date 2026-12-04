@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "dental-anxiety-first-step",
+      "title": "歯医者が怖い方へ｜不安の伝え方と最初の一歩",
+      "date": "2026-12-02",
+      "tags": [
+        "歯の豆知識",
+        "定期検診"
+      ],
+      "summary": "歯医者が怖くて足が遠のいている方へ。怖さは特別なものではなく心理的な反応の一つです。予約のときや当日に不安を伝える方法、合図の決め方、相談だけの受診から始める考え方を整理しました。",
+      "image": "blog/uploads/dental-anxiety-first-step.png"
+    },
+    {
       "id": "dental-terms-glossary",
       "title": "歯医者でよく聞く言葉｜インレー・スケーリング・根管治療の意味",
       "date": "2026-11-29",
