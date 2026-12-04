@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-03T20:16:24.222Z",
+  "generatedAt": "2026-12-04T20:16:26.361Z",
   "note": "ブログ記事の自動作成が参照するデータ。検索キーワードと記事ごとの閲覧数のみ（費用・訪問者数の合計は dashboard/data.enc 側）",
   "gscRange": {
-    "start": "2026-11-05",
-    "end": "2026-12-02"
+    "start": "2026-11-06",
+    "end": "2026-12-03"
   },
   "searchQueries": [
     {
       "query": "みのる歯科",
       "clicks": 5,
-      "impressions": 65,
-      "position": 5.5
+      "impressions": 66,
+      "position": 5.6
     },
     {
       "query": "みのる歯科医院",
@@ -21,8 +21,8 @@
     {
       "query": "東松山 歯医者",
       "clicks": 1,
-      "impressions": 23,
-      "position": 17.8
+      "impressions": 32,
+      "position": 14.7
     },
     {
       "query": "東松山市 歯科",
@@ -31,16 +31,16 @@
       "position": 3
     },
     {
-      "query": "東松山市 歯医者",
-      "clicks": 0,
-      "impressions": 16,
-      "position": 18.6
-    },
-    {
       "query": "東松山 歯医者 ランキング 高 評価",
       "clicks": 0,
-      "impressions": 15,
-      "position": 7.1
+      "impressions": 17,
+      "position": 6.6
+    },
+    {
+      "query": "東松山市 歯医者",
+      "clicks": 0,
+      "impressions": 14,
+      "position": 16.2
     },
     {
       "query": "東松山 歯医者 ランキング",
@@ -55,16 +55,16 @@
       "position": 23.9
     },
     {
+      "query": "歯医者 東松山",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 21.3
+    },
+    {
       "query": "歯医者",
       "clicks": 0,
       "impressions": 7,
       "position": 7.7
-    },
-    {
-      "query": "歯医者 東松山",
-      "clicks": 0,
-      "impressions": 7,
-      "position": 13.9
     },
     {
       "query": "こども 虫歯 予防",
@@ -229,6 +229,12 @@
       "position": 106
     },
     {
+      "query": "東松山 歯医者 おすすめ",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 29
+    },
+    {
       "query": "東松山市歯医者",
       "clicks": 0,
       "impressions": 1,
@@ -299,12 +305,6 @@
       "clicks": 0,
       "impressions": 1,
       "position": 1
-    },
-    {
-      "query": "近くの歯医者 高評価",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 1
     }
   ],
   "searchPages": [
@@ -312,7 +312,7 @@
       "page": "/",
       "title": null,
       "clicks": 20,
-      "impressions": 348,
+      "impressions": 364,
       "position": 9
     },
     {
