@@ -12,48 +12,227 @@
         "マップ経由の接点（電話・経路）と UX 改修の効果を見て、12 月の優先順位を決める"
       ],
       "steps": [
-        { "who": "運営者", "text": "git pull → 復号スクリプトを実行して「実行済み」と伝える。カレンダーの 2 つのプロンプトを順に貼る" },
-        { "who": "Claude", "text": "SEO の判定: 3 語の順位・表示・クリックを 11/14 前後と 11/21 の中間値と比べる。10 位以内に届いていなければ「診療内容の見出しに地名・症状語を足す」案を出す。その材料として claude-seo（/seo page・local・geo）を単発で回すかをここで決める" },
-        { "who": "Claude", "text": "広告の判定: 広告経由の電話・LINE 件数、検索パートナーの割合と 1 ページ離脱、検索語句の変化、管理画面の「ローカル アクション」。基準どおり「移行 / 継続 / 1 月再確認」を決め、移行なら画面を見ながら設定して changes.json に記録" },
-        { "who": "Claude と運営者", "text": "マップ: 電話・経路の 28 日比較とクチコミ件数。プロフィール充実・写真追加の進み具合を確認" },
-        { "who": "Claude", "text": "UX: Clarity の 2 週間分で、トップのスクロール到達・デッドクリック・録画から 11/17 改修の効果を見る" },
-        { "who": "Claude", "text": "1 枚の表で報告 → TODO.md と手順書を更新 → 次の確認日をカレンダーに登録" }
+        {
+          "who": "運営者",
+          "text": "git pull → 復号スクリプトを実行して「実行済み」と伝える。カレンダーの 2 つのプロンプトを順に貼る"
+        },
+        {
+          "who": "Claude",
+          "text": "SEO の判定: 3 語の順位・表示・クリックを 11/14 前後と 11/21 の中間値と比べる。10 位以内に届いていなければ「診療内容の見出しに地名・症状語を足す」案を出す。その材料として claude-seo（/seo page・local・geo）を単発で回すかをここで決める"
+        },
+        {
+          "who": "Claude",
+          "text": "広告の判定: 広告経由の電話・LINE 件数、検索パートナーの割合と 1 ページ離脱、検索語句の変化、管理画面の「ローカル アクション」。基準どおり「移行 / 継続 / 1 月再確認」を決め、移行なら画面を見ながら設定して changes.json に記録"
+        },
+        {
+          "who": "Claude と運営者",
+          "text": "マップ: 電話・経路の 28 日比較とクチコミ件数。プロフィール充実・写真追加の進み具合を確認"
+        },
+        {
+          "who": "Claude",
+          "text": "UX: Clarity の 2 週間分で、トップのスクロール到達・デッドクリック・録画から 11/17 改修の効果を見る"
+        },
+        {
+          "who": "Claude",
+          "text": "1 枚の表で報告 → TODO.md と手順書を更新 → 次の確認日をカレンダーに登録"
+        }
       ],
       "docs": [
-        { "label": "トップページ見直しの効果確認（手順書）", "url": "https://github.com/ttksaito/minoru-dental/blob/main/docs/ops/2026-12-05-top-page-seo-check.md" },
-        { "label": "広告の設定変更の効果確認（手順書）", "url": "https://github.com/ttksaito/minoru-dental/blob/main/docs/ops/2026-12-05-google-ads-check.md" },
-        { "label": "TODO.md（当日の流れ）", "url": "https://github.com/ttksaito/minoru-dental/blob/main/TODO.md" }
+        {
+          "label": "トップページ見直しの効果確認（手順書）",
+          "url": "https://github.com/ttksaito/minoru-dental/blob/main/docs/ops/2026-12-05-top-page-seo-check.md"
+        },
+        {
+          "label": "広告の設定変更の効果確認（手順書）",
+          "url": "https://github.com/ttksaito/minoru-dental/blob/main/docs/ops/2026-12-05-google-ads-check.md"
+        },
+        {
+          "label": "TODO.md（当日の流れ）",
+          "url": "https://github.com/ttksaito/minoru-dental/blob/main/TODO.md"
+        }
       ],
       "sections": [
         {
           "title": "SEO: 地名入りの検索が 1 ページ目に届いたか",
           "rule": "直近 14 日の平均順位（表示回数で重みづけ）が 10 位以内なら達成。3 語とも届いていなければ、診療内容の見出しに地名・症状語を足す案を出す",
           "metrics": [
-            { "type": "gsc_query", "query": "東松山 歯医者", "baseline": { "label": "11/14 時点", "position": 17.8 }, "targetPosition": 10 },
-            { "type": "gsc_query", "query": "東松山市 歯医者", "baseline": { "label": "11/14 時点", "position": 22.1 }, "targetPosition": 10 },
-            { "type": "gsc_query", "query": "東松山市 歯科", "baseline": { "label": "11/14 時点", "position": 22.6 }, "targetPosition": 10 }
+            {
+              "type": "gsc_query",
+              "query": "東松山 歯医者",
+              "baseline": {
+                "label": "11/14 時点",
+                "position": 17.8
+              },
+              "targetPosition": 10
+            },
+            {
+              "type": "gsc_query",
+              "query": "東松山市 歯医者",
+              "baseline": {
+                "label": "11/14 時点",
+                "position": 22.1
+              },
+              "targetPosition": 10
+            },
+            {
+              "type": "gsc_query",
+              "query": "東松山市 歯科",
+              "baseline": {
+                "label": "11/14 時点",
+                "position": 22.6
+              },
+              "targetPosition": 10
+            }
           ]
         },
         {
           "title": "Google 広告: 電話・LINE につながったか",
           "rule": "11/14 以降の広告経由のキーイベント（電話・LINE・地図）が 1 件以上なら継続して絞り込み。0 件かつ検索パートナー経由が過半なら通常の検索キャンペーンへ移行。パートナー経由が少数に減っていれば継続して 1 月に再確認",
           "metrics": [
-            { "type": "ads_since", "since": "2026-11-14", "targetKeyEvents": 1 },
-            { "type": "clarity_partner", "since": "2026-11-14", "maxShare": 0.5 }
+            {
+              "type": "ads_since",
+              "since": "2026-11-14",
+              "targetKeyEvents": 1
+            },
+            {
+              "type": "clarity_partner",
+              "since": "2026-11-14",
+              "maxShare": 0.5
+            }
           ]
         },
         {
           "title": "Google マップ: 接点は増えているか",
           "rule": "電話と経路検索の直近 28 日を前の 28 日と比べる。広告のリンク先をサイトに変えた分、マップ側の通話が減っていないかも見る",
           "metrics": [
-            { "type": "gbp_compare" }
+            {
+              "type": "gbp_compare"
+            }
           ]
         },
         {
           "title": "UX: 11/17 の改修は効いたか",
           "rule": "改修前後でスクロール深度が上がり、反応しないクリック・怒りクリックが増えていなければ良い。録画も見て判断",
           "metrics": [
-            { "type": "clarity_ux", "since": "2026-11-17" }
+            {
+              "type": "clarity_ux",
+              "since": "2026-11-17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26",
+      "date": "2026-12-26",
+      "title": "診療内容の見出し変更の効果確認",
+      "summary": "12/05 に診療内容の見出しへ地名・症状語を足した効果を確かめる日。",
+      "goals": [
+        "「東松山 歯医者」「東松山市 歯医者」が 1 ページ目（10 位以内）に届いたか",
+        "症状語つきの地名検索（親知らず・虫歯 × 東松山 など）に表示が出始めたか"
+      ],
+      "steps": [
+        {
+          "who": "運営者",
+          "text": "カレンダーのプロンプトを貼る"
+        },
+        {
+          "who": "Claude",
+          "text": "12/05 以降の順位・表示・クリックを集計して基準と比べ、次の手を提案 → TODO.md 更新"
+        }
+      ],
+      "docs": [
+        {
+          "label": "診療内容の見出し変更の効果確認（手順書）",
+          "url": "https://github.com/ttksaito/minoru-dental/blob/main/docs/ops/2026-12-26-services-seo-check.md"
+        }
+      ],
+      "sections": [
+        {
+          "title": "SEO: 地名入りの検索が 1 ページ目に届いたか",
+          "rule": "直近 14 日の平均順位（表示回数で重みづけ）が 10 位以内なら達成",
+          "metrics": [
+            {
+              "type": "gsc_query",
+              "query": "東松山 歯医者",
+              "baseline": {
+                "label": "12/05 時点",
+                "position": 15.2
+              },
+              "targetPosition": 10
+            },
+            {
+              "type": "gsc_query",
+              "query": "東松山市 歯医者",
+              "baseline": {
+                "label": "12/05 時点",
+                "position": 14.5
+              },
+              "targetPosition": 10
+            },
+            {
+              "type": "gsc_query",
+              "query": "東松山市 歯科",
+              "baseline": {
+                "label": "12/05 時点",
+                "position": 3.0
+              },
+              "targetPosition": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-09",
+      "date": "2027-01-09",
+      "title": "Google 広告の継続確認",
+      "summary": "12/05 にスマート アシスト継続と決めた広告が、電話・LINE につながり続けているかを確かめる日。",
+      "goals": [
+        "広告経由の電話・LINE が月 2 件以上あるか",
+        "検索パートナー経由が少数のままか",
+        "マップからの通話がさらに減っていないか"
+      ],
+      "steps": [
+        {
+          "who": "運営者",
+          "text": "カレンダーのプロンプトを貼る。管理画面を Claude が読むのを了承する"
+        },
+        {
+          "who": "Claude",
+          "text": "12/05 以降の数字と管理画面（通話・ローカル アクション・検索語句）で「継続 / 移行」を判定 → TODO.md 更新"
+        }
+      ],
+      "docs": [
+        {
+          "label": "Google 広告の継続確認（手順書）",
+          "url": "https://github.com/ttksaito/minoru-dental/blob/main/docs/ops/2027-01-09-google-ads-check.md"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Google 広告: 電話・LINE につながっているか",
+          "rule": "12/05 以降の広告経由キーイベントが 2 件以上かつパートナー経由が半数未満なら継続。0〜1 件またはパートナー経由が過半なら通常の検索キャンペーンへの移行を提案",
+          "metrics": [
+            {
+              "type": "ads_since",
+              "since": "2026-12-05",
+              "targetKeyEvents": 2
+            },
+            {
+              "type": "clarity_partner",
+              "since": "2026-12-05",
+              "maxShare": 0.5
+            }
+          ]
+        },
+        {
+          "title": "Google マップ: 通話は減っていないか",
+          "rule": "電話と経路検索の直近 28 日を前の 28 日と比べる。12/05 時点は通話 7（前 16）",
+          "metrics": [
+            {
+              "type": "gbp_compare"
+            }
           ]
         }
       ]
