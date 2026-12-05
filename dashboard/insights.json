@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T20:16:26.361Z",
+  "generatedAt": "2026-12-05T20:16:22.199Z",
   "note": "ブログ記事の自動作成が参照するデータ。検索キーワードと記事ごとの閲覧数のみ（費用・訪問者数の合計は dashboard/data.enc 側）",
   "gscRange": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
   },
   "searchQueries": [
     {
@@ -21,8 +21,14 @@
     {
       "query": "東松山 歯医者",
       "clicks": 1,
-      "impressions": 32,
-      "position": 14.7
+      "impressions": 31,
+      "position": 14.8
+    },
+    {
+      "query": "東松山 歯医者 ランキング 高 評価",
+      "clicks": 1,
+      "impressions": 19,
+      "position": 6.1
     },
     {
       "query": "東松山市 歯科",
@@ -31,40 +37,34 @@
       "position": 3
     },
     {
-      "query": "東松山 歯医者 ランキング 高 評価",
+      "query": "東松山 歯医者 ランキング",
       "clicks": 0,
-      "impressions": 17,
-      "position": 6.6
+      "impressions": 13,
+      "position": 10.5
     },
     {
       "query": "東松山市 歯医者",
       "clicks": 0,
-      "impressions": 14,
-      "position": 16.2
-    },
-    {
-      "query": "東松山 歯医者 ランキング",
-      "clicks": 0,
-      "impressions": 11,
-      "position": 10.5
+      "impressions": 13,
+      "position": 16.5
     },
     {
       "query": "東松山 歯科",
       "clicks": 0,
-      "impressions": 10,
-      "position": 23.9
+      "impressions": 11,
+      "position": 23.5
     },
     {
       "query": "歯医者 東松山",
       "clicks": 0,
-      "impressions": 9,
-      "position": 21.3
+      "impressions": 11,
+      "position": 20.2
     },
     {
       "query": "歯医者",
       "clicks": 0,
-      "impressions": 7,
-      "position": 7.7
+      "impressions": 8,
+      "position": 7.9
     },
     {
       "query": "こども 虫歯 予防",
@@ -91,6 +91,12 @@
       "position": 6.5
     },
     {
+      "query": "東松山歯医者",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 24.8
+    },
+    {
       "query": "みのるしか",
       "clicks": 0,
       "impressions": 3,
@@ -115,12 +121,6 @@
       "position": 18
     },
     {
-      "query": "東松山歯医者",
-      "clicks": 0,
-      "impressions": 3,
-      "position": 20
-    },
-    {
       "query": "栄田歯科医院",
       "clicks": 0,
       "impressions": 3,
@@ -143,12 +143,6 @@
       "clicks": 0,
       "impressions": 2,
       "position": 11
-    },
-    {
-      "query": "東松山 歯医者 日曜日",
-      "clicks": 0,
-      "impressions": 2,
-      "position": 19
     },
     {
       "query": "東松山歯科",
@@ -199,6 +193,12 @@
       "position": 39
     },
     {
+      "query": "みうら歯科クリニック",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
       "query": "みのり歯科",
       "clicks": 0,
       "impressions": 1,
@@ -229,10 +229,22 @@
       "position": 106
     },
     {
+      "query": "子ども歯医者",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
+    },
+    {
       "query": "東松山 歯医者 おすすめ",
       "clicks": 0,
       "impressions": 1,
       "position": 29
+    },
+    {
+      "query": "東松山 歯医者 日曜日",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 35
     },
     {
       "query": "東松山市歯医者",
@@ -289,31 +301,26 @@
       "position": 28
     },
     {
-      "query": "歯科医院",
+      "query": "歯磨き コツ",
       "clicks": 0,
       "impressions": 1,
-      "position": 1
-    },
-    {
-      "query": "比企郡 歯医者",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 21
-    },
-    {
-      "query": "西尾歯科",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 1
+      "position": 53
     }
   ],
   "searchPages": [
     {
       "page": "/",
       "title": null,
-      "clicks": 20,
-      "impressions": 364,
-      "position": 9
+      "clicks": 22,
+      "impressions": 380,
+      "position": 9.3
+    },
+    {
+      "page": "/blog/proper-brushing/",
+      "title": "正しい歯磨きの方法と注意点",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 41.7
     },
     {
       "page": "/blog/child-dental-care/",
@@ -335,13 +342,6 @@
       "clicks": 0,
       "impressions": 6,
       "position": 17.5
-    },
-    {
-      "page": "/blog/proper-brushing/",
-      "title": "正しい歯磨きの方法と注意点",
-      "clicks": 0,
-      "impressions": 6,
-      "position": 24
     },
     {
       "page": "/blog.html",
