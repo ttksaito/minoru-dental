@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-06T20:16:22.125Z",
+  "generatedAt": "2026-12-07T20:16:24.897Z",
   "note": "ブログ記事の自動作成が参照するデータ。検索キーワードと記事ごとの閲覧数のみ（費用・訪問者数の合計は dashboard/data.enc 側）",
   "gscRange": {
-    "start": "2026-11-08",
-    "end": "2026-12-05"
+    "start": "2026-11-09",
+    "end": "2026-12-06"
   },
   "searchQueries": [
     {
       "query": "みのる歯科",
       "clicks": 5,
-      "impressions": 68,
-      "position": 5.7
+      "impressions": 71,
+      "position": 5.5
     },
     {
       "query": "みのる歯科医院",
@@ -21,8 +21,8 @@
     {
       "query": "東松山 歯医者",
       "clicks": 1,
-      "impressions": 30,
-      "position": 14.8
+      "impressions": 31,
+      "position": 15.2
     },
     {
       "query": "東松山 歯医者 ランキング 高 評価",
@@ -39,8 +39,8 @@
     {
       "query": "東松山 歯医者 ランキング",
       "clicks": 0,
-      "impressions": 16,
-      "position": 9.3
+      "impressions": 20,
+      "position": 8.8
     },
     {
       "query": "東松山 歯科",
@@ -63,8 +63,8 @@
     {
       "query": "歯医者",
       "clicks": 0,
-      "impressions": 8,
-      "position": 7.9
+      "impressions": 10,
+      "position": 15.9
     },
     {
       "query": "こども 虫歯 予防",
@@ -199,6 +199,12 @@
       "position": 11
     },
     {
+      "query": "みつる歯科",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 86
+    },
+    {
       "query": "みのり歯科",
       "clicks": 0,
       "impressions": 1,
@@ -289,22 +295,16 @@
       "position": 85
     },
     {
-      "query": "歯医者 近く",
+      "query": "歯医者 一歳",
       "clicks": 0,
       "impressions": 1,
-      "position": 1
+      "position": 3
     },
     {
-      "query": "歯医者 高評価",
+      "query": "歯医者 予約",
       "clicks": 0,
       "impressions": 1,
-      "position": 28
-    },
-    {
-      "query": "歯磨き コツ",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 53
+      "position": 12
     }
   ],
   "searchPages": [
@@ -312,8 +312,8 @@
       "page": "/",
       "title": null,
       "clicks": 22,
-      "impressions": 391,
-      "position": 9.3
+      "impressions": 406,
+      "position": 9.8
     },
     {
       "page": "/blog/proper-brushing/",
