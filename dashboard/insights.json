@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-07T20:16:24.897Z",
+  "generatedAt": "2026-12-08T20:16:28.475Z",
   "note": "ブログ記事の自動作成が参照するデータ。検索キーワードと記事ごとの閲覧数のみ（費用・訪問者数の合計は dashboard/data.enc 側）",
   "gscRange": {
-    "start": "2026-11-09",
-    "end": "2026-12-06"
+    "start": "2026-11-10",
+    "end": "2026-12-07"
   },
   "searchQueries": [
     {
       "query": "みのる歯科",
       "clicks": 5,
-      "impressions": 71,
+      "impressions": 72,
       "position": 5.5
     },
     {
@@ -21,14 +21,14 @@
     {
       "query": "東松山 歯医者",
       "clicks": 1,
-      "impressions": 31,
-      "position": 15.2
+      "impressions": 32,
+      "position": 15.4
     },
     {
       "query": "東松山 歯医者 ランキング 高 評価",
       "clicks": 1,
-      "impressions": 19,
-      "position": 6.1
+      "impressions": 21,
+      "position": 5.9
     },
     {
       "query": "東松山市 歯科",
@@ -39,8 +39,8 @@
     {
       "query": "東松山 歯医者 ランキング",
       "clicks": 0,
-      "impressions": 20,
-      "position": 8.8
+      "impressions": 21,
+      "position": 8.4
     },
     {
       "query": "東松山 歯科",
@@ -55,16 +55,16 @@
       "position": 16.5
     },
     {
+      "query": "歯医者",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 14.5
+    },
+    {
       "query": "歯医者 東松山",
       "clicks": 0,
       "impressions": 11,
       "position": 20.2
-    },
-    {
-      "query": "歯医者",
-      "clicks": 0,
-      "impressions": 10,
-      "position": 15.9
     },
     {
       "query": "こども 虫歯 予防",
@@ -79,12 +79,6 @@
       "position": 1.6
     },
     {
-      "query": "みのる歯科 予約",
-      "clicks": 0,
-      "impressions": 4,
-      "position": 15.5
-    },
-    {
       "query": "パニック障害 歯医者",
       "clicks": 0,
       "impressions": 4,
@@ -97,10 +91,10 @@
       "position": 24.8
     },
     {
-      "query": "みのるしか",
+      "query": "みのる歯科 予約",
       "clicks": 0,
       "impressions": 3,
-      "position": 3.3
+      "position": 18
     },
     {
       "query": "インプラント",
@@ -131,6 +125,12 @@
       "clicks": 0,
       "impressions": 2,
       "position": 1
+    },
+    {
+      "query": "みのるしか",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 2.5
     },
     {
       "query": "みのる歯科 浮間舟渡",
@@ -208,7 +208,7 @@
       "query": "みのり歯科",
       "clicks": 0,
       "impressions": 1,
-      "position": 4
+      "position": 1
     },
     {
       "query": "みのる歯科クリニック",
@@ -312,8 +312,8 @@
       "page": "/",
       "title": null,
       "clicks": 22,
-      "impressions": 406,
-      "position": 9.8
+      "impressions": 426,
+      "position": 9.9
     },
     {
       "page": "/blog/proper-brushing/",
@@ -323,18 +323,18 @@
       "position": 41.7
     },
     {
+      "page": "/blog/denture-chewing-power/",
+      "title": "入れ歯になると、どのくらい噛めなくなる？",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 3.1
+    },
+    {
       "page": "/blog/child-dental-care/",
       "title": "お子様の歯を守るために知っておきたいこと",
       "clicks": 0,
       "impressions": 7,
       "position": 7.9
-    },
-    {
-      "page": "/blog/denture-chewing-power/",
-      "title": "入れ歯になると、どのくらい噛めなくなる？",
-      "clicks": 0,
-      "impressions": 7,
-      "position": 3.4
     },
     {
       "page": "/blog/first-visit-questions/",
