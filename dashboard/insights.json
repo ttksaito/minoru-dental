@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T20:16:28.475Z",
+  "generatedAt": "2026-12-09T20:16:23.506Z",
   "note": "ブログ記事の自動作成が参照するデータ。検索キーワードと記事ごとの閲覧数のみ（費用・訪問者数の合計は dashboard/data.enc 側）",
   "gscRange": {
-    "start": "2026-11-10",
-    "end": "2026-12-07"
+    "start": "2026-11-11",
+    "end": "2026-12-08"
   },
   "searchQueries": [
     {
@@ -16,19 +16,25 @@
       "query": "みのる歯科医院",
       "clicks": 3,
       "impressions": 7,
-      "position": 3.9
+      "position": 3.7
+    },
+    {
+      "query": "近くの歯科医院",
+      "clicks": 3,
+      "impressions": 4,
+      "position": 1.5
     },
     {
       "query": "東松山 歯医者",
       "clicks": 1,
-      "impressions": 32,
-      "position": 15.4
+      "impressions": 36,
+      "position": 14.8
     },
     {
       "query": "東松山 歯医者 ランキング 高 評価",
       "clicks": 1,
-      "impressions": 21,
-      "position": 5.9
+      "impressions": 22,
+      "position": 6
     },
     {
       "query": "東松山市 歯科",
@@ -45,14 +51,14 @@
     {
       "query": "東松山 歯科",
       "clicks": 0,
-      "impressions": 13,
-      "position": 24.7
+      "impressions": 14,
+      "position": 24.3
     },
     {
       "query": "東松山市 歯医者",
       "clicks": 0,
-      "impressions": 13,
-      "position": 16.5
+      "impressions": 12,
+      "position": 16
     },
     {
       "query": "歯医者",
@@ -71,6 +77,12 @@
       "clicks": 0,
       "impressions": 6,
       "position": 9
+    },
+    {
+      "query": "みつる 歯科 東村山",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 58.2
     },
     {
       "query": "近くの歯医者",
@@ -259,6 +271,12 @@
       "position": 8
     },
     {
+      "query": "正しい 歯磨き",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 57
+    },
+    {
       "query": "正しい歯磨きのやり方",
       "clicks": 0,
       "impressions": 1,
@@ -287,47 +305,29 @@
       "clicks": 0,
       "impressions": 1,
       "position": 4
-    },
-    {
-      "query": "歯医者 はじめて",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 85
-    },
-    {
-      "query": "歯医者 一歳",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 3
-    },
-    {
-      "query": "歯医者 予約",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 12
     }
   ],
   "searchPages": [
     {
       "page": "/",
       "title": null,
-      "clicks": 22,
-      "impressions": 426,
-      "position": 9.9
+      "clicks": 25,
+      "impressions": 446,
+      "position": 10.5
     },
     {
       "page": "/blog/proper-brushing/",
       "title": "正しい歯磨きの方法と注意点",
       "clicks": 0,
-      "impressions": 11,
-      "position": 41.7
+      "impressions": 12,
+      "position": 43
     },
     {
       "page": "/blog/denture-chewing-power/",
       "title": "入れ歯になると、どのくらい噛めなくなる？",
       "clicks": 0,
-      "impressions": 8,
-      "position": 3.1
+      "impressions": 11,
+      "position": 3
     },
     {
       "page": "/blog/child-dental-care/",
@@ -347,8 +347,8 @@
       "page": "/blog.html",
       "title": null,
       "clicks": 0,
-      "impressions": 2,
-      "position": 3
+      "impressions": 5,
+      "position": 3.8
     },
     {
       "page": "/blog/regular-checkup/",
