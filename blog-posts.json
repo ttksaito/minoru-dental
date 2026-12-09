@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "child-finishing-brushing-guide",
+      "title": "子どもの仕上げ磨きはいつまで？年齢別の進め方とフッ素の量",
+      "date": "2026-12-08",
+      "tags": [
+        "小児歯科",
+        "歯磨き"
+      ],
+      "summary": "子どもの仕上げ磨きは何歳まで必要か、嫌がるときはどうするか。4学会の推奨（2023年版）にある年齢別の歯磨剤の量と使い方をもとに、仕上げ磨きの進め方と、やめどきの考え方を整理しました。",
+      "image": "blog/uploads/child-finishing-brushing-guide.png"
+    },
+    {
       "id": "dental-anxiety-first-step",
       "title": "歯医者が怖い方へ｜不安の伝え方と最初の一歩",
       "date": "2026-12-02",
