@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T09:16:27.244Z",
+  "generatedAt": "2026-12-10T20:16:23.661Z",
   "note": "ブログ記事の自動作成が参照するデータ。検索キーワードと記事ごとの閲覧数のみ（費用・訪問者数の合計は dashboard/data.enc 側）",
   "gscRange": {
-    "start": "2026-11-11",
-    "end": "2026-12-08"
+    "start": "2026-11-12",
+    "end": "2026-12-09"
   },
   "searchQueries": [
     {
       "query": "みのる歯科",
       "clicks": 5,
-      "impressions": 72,
+      "impressions": 73,
       "position": 5.5
     },
     {
@@ -21,20 +21,20 @@
     {
       "query": "近くの歯科医院",
       "clicks": 3,
-      "impressions": 4,
-      "position": 1.5
+      "impressions": 5,
+      "position": 1.6
     },
     {
       "query": "東松山 歯医者",
       "clicks": 1,
       "impressions": 36,
-      "position": 14.8
+      "position": 15.2
     },
     {
       "query": "東松山 歯医者 ランキング 高 評価",
       "clicks": 1,
-      "impressions": 22,
-      "position": 6
+      "impressions": 24,
+      "position": 5.8
     },
     {
       "query": "東松山市 歯科",
@@ -45,20 +45,20 @@
     {
       "query": "東松山 歯医者 ランキング",
       "clicks": 0,
-      "impressions": 21,
-      "position": 8.4
+      "impressions": 23,
+      "position": 8.1
     },
     {
       "query": "東松山 歯科",
       "clicks": 0,
-      "impressions": 14,
-      "position": 24.3
+      "impressions": 18,
+      "position": 24.8
     },
     {
       "query": "東松山市 歯医者",
       "clicks": 0,
-      "impressions": 12,
-      "position": 16
+      "impressions": 11,
+      "position": 16.1
     },
     {
       "query": "歯医者",
@@ -73,6 +73,12 @@
       "position": 20.2
     },
     {
+      "query": "近くの歯医者",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 3.3
+    },
+    {
       "query": "こども 虫歯 予防",
       "clicks": 0,
       "impressions": 6,
@@ -85,16 +91,16 @@
       "position": 58.2
     },
     {
-      "query": "近くの歯医者",
-      "clicks": 0,
-      "impressions": 5,
-      "position": 1.6
-    },
-    {
       "query": "パニック障害 歯医者",
       "clicks": 0,
       "impressions": 4,
       "position": 6.5
+    },
+    {
+      "query": "東松山 歯医者 痛くない",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 7
     },
     {
       "query": "東松山歯医者",
@@ -133,6 +139,12 @@
       "position": 1
     },
     {
+      "query": "虫歯",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 6.3
+    },
+    {
       "query": "うさぎ歯科",
       "clicks": 0,
       "impressions": 2,
@@ -157,6 +169,12 @@
       "position": 11
     },
     {
+      "query": "東松山 歯医者 おすすめ",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 18
+    },
+    {
       "query": "東松山歯科",
       "clicks": 0,
       "impressions": 2,
@@ -169,6 +187,12 @@
       "position": 4
     },
     {
+      "query": "歯医者 定休日",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 1
+    },
+    {
       "query": "歯医者 高坂",
       "clicks": 0,
       "impressions": 2,
@@ -179,12 +203,6 @@
       "clicks": 0,
       "impressions": 2,
       "position": 1
-    },
-    {
-      "query": "虫歯",
-      "clicks": 0,
-      "impressions": 2,
-      "position": 6
     },
     {
       "query": "うさぎ歯科 予約",
@@ -253,10 +271,16 @@
       "position": 1
     },
     {
-      "query": "東松山 歯医者 おすすめ",
+      "query": "新しい歯医者",
       "clicks": 0,
       "impressions": 1,
-      "position": 29
+      "position": 1
+    },
+    {
+      "query": "東松山 口腔外科",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 16
     },
     {
       "query": "東松山 歯医者 日曜日",
@@ -281,39 +305,15 @@
       "clicks": 0,
       "impressions": 1,
       "position": 60
-    },
-    {
-      "query": "歯を磨く",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 56
-    },
-    {
-      "query": "歯ブラシ 使い方",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 8
-    },
-    {
-      "query": "歯並び",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 7
-    },
-    {
-      "query": "歯医者 1.6 km 以内",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 4
     }
   ],
   "searchPages": [
     {
       "page": "/",
       "title": null,
-      "clicks": 25,
-      "impressions": 446,
-      "position": 10.5
+      "clicks": 24,
+      "impressions": 473,
+      "position": 10.4
     },
     {
       "page": "/blog/proper-brushing/",
@@ -337,18 +337,18 @@
       "position": 7.9
     },
     {
-      "page": "/blog/first-visit-questions/",
-      "title": "初めて（久しぶりに）歯医者に行く前に、聞いておくと楽になる質問リスト",
-      "clicks": 0,
-      "impressions": 6,
-      "position": 17.5
-    },
-    {
       "page": "/blog.html",
       "title": null,
       "clicks": 0,
-      "impressions": 5,
-      "position": 3.8
+      "impressions": 6,
+      "position": 10.8
+    },
+    {
+      "page": "/blog/first-visit-questions/",
+      "title": "初めて（久しぶりに）歯医者に行く前に、聞いておくと楽になる質問リスト",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 4
     },
     {
       "page": "/blog/regular-checkup/",
