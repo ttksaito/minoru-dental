@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-12T10:54:42.834Z",
+  "generatedAt": "2026-12-12T20:16:26.536Z",
   "note": "ブログ記事の自動作成が参照するデータ。検索キーワードと記事ごとの閲覧数のみ（費用・訪問者数の合計は dashboard/data.enc 側）",
   "gscRange": {
-    "start": "2026-11-13",
-    "end": "2026-12-10"
+    "start": "2026-11-14",
+    "end": "2026-12-11"
   },
   "searchQueries": [
     {
       "query": "みのる歯科",
       "clicks": 7,
-      "impressions": 73,
-      "position": 5.3
+      "impressions": 68,
+      "position": 5
     },
     {
       "query": "みのる歯科医院",
@@ -27,8 +27,8 @@
     {
       "query": "東松山 歯医者",
       "clicks": 1,
-      "impressions": 41,
-      "position": 14.8
+      "impressions": 40,
+      "position": 14.9
     },
     {
       "query": "東松山 歯医者 ランキング 高 評価",
@@ -69,8 +69,8 @@
     {
       "query": "東松山市 歯医者",
       "clicks": 0,
-      "impressions": 12,
-      "position": 16.2
+      "impressions": 11,
+      "position": 14.7
     },
     {
       "query": "東松山 歯医者 痛くない",
@@ -85,16 +85,16 @@
       "position": 4.2
     },
     {
-      "query": "こども 虫歯 予防",
-      "clicks": 0,
-      "impressions": 6,
-      "position": 9
-    },
-    {
       "query": "みつる 歯科 東村山",
       "clicks": 0,
       "impressions": 6,
       "position": 58.2
+    },
+    {
+      "query": "こども 虫歯 予防",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 9.6
     },
     {
       "query": "パニック障害 歯医者",
@@ -312,7 +312,7 @@
       "page": "/",
       "title": null,
       "clicks": 29,
-      "impressions": 534,
+      "impressions": 526,
       "position": 10
     },
     {
@@ -347,8 +347,8 @@
       "page": "/blog/child-dental-care/",
       "title": "お子様の歯を守るために知っておきたいこと",
       "clicks": 0,
-      "impressions": 7,
-      "position": 7.9
+      "impressions": 6,
+      "position": 8.2
     },
     {
       "page": "/blog/first-visit-questions/",
@@ -398,11 +398,6 @@
     {
       "path": "/blog/higashimatsuyama-dental-checkup/",
       "title": "東松山市の無料歯科健診まとめ｜歯周疾患検診・ファミリー歯科健診",
-      "pageViews": 1
-    },
-    {
-      "path": "/blog/regular-checkup/",
-      "title": "定期検診の重要性について",
       "pageViews": 1
     },
     {
