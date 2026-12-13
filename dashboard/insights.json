@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-13T09:00:27.522Z",
+  "generatedAt": "2026-12-13T20:16:24.388Z",
   "note": "ブログ記事の自動作成が参照するデータ。検索キーワードと記事ごとの閲覧数のみ（費用・訪問者数の合計は dashboard/data.enc 側）",
   "gscRange": {
-    "start": "2026-11-14",
-    "end": "2026-12-11"
+    "start": "2026-11-15",
+    "end": "2026-12-12"
   },
   "searchQueries": [
     {
       "query": "みのる歯科",
       "clicks": 7,
-      "impressions": 70,
-      "position": 4.9
+      "impressions": 68,
+      "position": 4.8
     },
     {
       "query": "みのる歯科医院",
@@ -121,12 +121,6 @@
       "position": 1
     },
     {
-      "query": "みのる歯科 予約",
-      "clicks": 0,
-      "impressions": 3,
-      "position": 18
-    },
-    {
       "query": "インプラント",
       "clicks": 0,
       "impressions": 3,
@@ -167,12 +161,6 @@
       "clicks": 0,
       "impressions": 2,
       "position": 1
-    },
-    {
-      "query": "みのるしか",
-      "clicks": 0,
-      "impressions": 2,
-      "position": 2.5
     },
     {
       "query": "みのる歯科 浮間舟渡",
@@ -283,6 +271,18 @@
       "position": 19
     },
     {
+      "query": "みのるしか",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "query": "みのる歯科 予約",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 20
+    },
+    {
       "query": "みのる歯科クリニック",
       "clicks": 0,
       "impressions": 1,
@@ -312,8 +312,8 @@
       "page": "/",
       "title": null,
       "clicks": 29,
-      "impressions": 542,
-      "position": 10
+      "impressions": 531,
+      "position": 10.1
     },
     {
       "page": "/blog/remaining-teeth-by-age/",
@@ -333,15 +333,8 @@
       "page": "/blog/proper-brushing/",
       "title": "正しい歯磨きの方法と注意点",
       "clicks": 0,
-      "impressions": 11,
-      "position": 41.8
-    },
-    {
-      "page": "/blog.html",
-      "title": null,
-      "clicks": 0,
-      "impressions": 8,
-      "position": 8.5
+      "impressions": 10,
+      "position": 44.9
     },
     {
       "page": "/blog/toothbrush-selection-guide/",
@@ -349,6 +342,13 @@
       "clicks": 0,
       "impressions": 8,
       "position": 8
+    },
+    {
+      "page": "/blog.html",
+      "title": null,
+      "clicks": 0,
+      "impressions": 7,
+      "position": 9.4
     },
     {
       "page": "/blog/child-dental-care/",
@@ -361,8 +361,8 @@
       "page": "/blog/first-visit-questions/",
       "title": "初めて（久しぶりに）歯医者に行く前に、聞いておくと楽になる質問リスト",
       "clicks": 0,
-      "impressions": 6,
-      "position": 4.7
+      "impressions": 4,
+      "position": 6.3
     },
     {
       "page": "/blog/dental-medical-expense-deduction/",
@@ -381,6 +381,11 @@
   ],
   "blogPageViews": [
     {
+      "path": "/blog/remaining-teeth-by-age/",
+      "title": "歯は何歳で何本残る？年齢別の平均本数【令和6年調査】",
+      "pageViews": 3
+    },
+    {
       "path": "/blog/best-brushing-timing/",
       "title": "歯を磨くベストなタイミングはいつ？",
       "pageViews": 1
@@ -398,11 +403,6 @@
     {
       "path": "/blog/higashimatsuyama-dental-checkup/",
       "title": "東松山市の無料歯科健診まとめ｜歯周疾患検診・ファミリー歯科健診",
-      "pageViews": 1
-    },
-    {
-      "path": "/blog/remaining-teeth-by-age/",
-      "title": "歯は何歳で何本残る？年齢別の平均本数【令和6年調査】",
       "pageViews": 1
     },
     {
