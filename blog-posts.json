@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": "year-end-dental-checklist",
+      "title": "年末年始の前に歯医者へ｜休診中に困らないための準備と東松山の連絡先",
+      "date": "2026-12-13",
+      "tags": [
+        "予防歯科",
+        "虫歯予防"
+      ],
+      "summary": "年末年始の休診中に歯が痛くなると困ります。年内に受診しておきたい症状の目安、お餅やお菓子が増える時期の間食の考え方、東松山市休日歯科センターの年末年始の診療日と連絡先を公的な情報でまとめました。",
+      "image": "blog/uploads/year-end-dental-checklist.png"
+    },
+    {
       "id": "choosing-dentist-higashimatsuyama",
       "title": "東松山で歯医者を選ぶ前に｜ランキングの見方と確認したい5点",
       "date": "2026-12-11",

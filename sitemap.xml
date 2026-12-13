@@ -4,23 +4,34 @@
 
   <url>
     <loc>https://www.minoru-dental.jp/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
     <loc>https://www.minoru-dental.jp/blog.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://www.minoru-dental.jp/hamigaki.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://www.minoru-dental.jp/blog/year-end-dental-checklist/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.minoru-dental.jp/blog/uploads/year-end-dental-checklist.png</image:loc>
+      <image:title>年末年始の前に歯医者へ｜休診中に困らないための準備と東松山の連絡先</image:title>
+    </image:image>
   </url>
 
   <url>
