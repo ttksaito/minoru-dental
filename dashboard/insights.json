@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-14T09:25:18.405Z",
+  "generatedAt": "2026-12-14T20:16:22.927Z",
   "note": "ブログ記事の自動作成が参照するデータ。検索キーワードと記事ごとの閲覧数のみ（費用・訪問者数の合計は dashboard/data.enc 側）",
   "gscRange": {
-    "start": "2026-11-15",
-    "end": "2026-12-12"
+    "start": "2026-11-16",
+    "end": "2026-12-13"
   },
   "searchQueries": [
     {
       "query": "みのる歯科",
       "clicks": 7,
-      "impressions": 69,
-      "position": 4.8
+      "impressions": 65,
+      "position": 4.6
     },
     {
       "query": "みのる歯科医院",
@@ -312,7 +312,7 @@
       "page": "/",
       "title": null,
       "clicks": 29,
-      "impressions": 543,
+      "impressions": 534,
       "position": 10.2
     },
     {
@@ -340,8 +340,8 @@
       "page": "/blog/proper-brushing/",
       "title": "正しい歯磨きの方法と注意点",
       "clicks": 0,
-      "impressions": 10,
-      "position": 44.9
+      "impressions": 9,
+      "position": 49
     },
     {
       "page": "/blog.html",
@@ -354,8 +354,8 @@
       "page": "/blog/child-dental-care/",
       "title": "お子様の歯を守るために知っておきたいこと",
       "clicks": 0,
-      "impressions": 6,
-      "position": 8.2
+      "impressions": 5,
+      "position": 9.6
     },
     {
       "page": "/blog/dental-terms-glossary/",
@@ -365,34 +365,39 @@
       "position": 14.5
     },
     {
-      "page": "/blog/first-visit-questions/",
-      "title": "初めて（久しぶりに）歯医者に行く前に、聞いておくと楽になる質問リスト",
-      "clicks": 0,
-      "impressions": 4,
-      "position": 6.3
-    },
-    {
       "page": "/blog/dental-medical-expense-deduction/",
       "title": "歯の治療費は医療費控除になる？年内に確認したいこと",
       "clicks": 0,
       "impressions": 3,
       "position": 5.7
+    },
+    {
+      "page": "/blog/regular-checkup/",
+      "title": "定期検診の重要性について",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 16.3
     }
   ],
   "blogPageViews": [
     {
       "path": "/blog/remaining-teeth-by-age/",
       "title": "歯は何歳で何本残る？年齢別の平均本数【令和6年調査】",
-      "pageViews": 3
+      "pageViews": 5
+    },
+    {
+      "path": "/blog/dental-anxiety-first-step/",
+      "title": "歯医者が怖い方へ｜不安の伝え方と最初の一歩",
+      "pageViews": 2
+    },
+    {
+      "path": "/blog/year-end-dental-checklist/",
+      "title": "年末年始の前に歯医者へ｜休診中に困らないための準備と東松山の連絡先",
+      "pageViews": 2
     },
     {
       "path": "/blog/best-brushing-timing/",
       "title": "歯を磨くベストなタイミングはいつ？",
-      "pageViews": 1
-    },
-    {
-      "path": "/blog/denture-chewing-power/",
-      "title": "入れ歯になると、どのくらい噛めなくなる？",
       "pageViews": 1
     },
     {
