@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "rangeDays": 90,
   "posts": [
     {
@@ -7,11 +7,11 @@
       "views": 8
     },
     {
-      "id": "regular-checkup",
-      "views": 4
+      "id": "remaining-teeth-by-age",
+      "views": 6
     },
     {
-      "id": "remaining-teeth-by-age",
+      "id": "regular-checkup",
       "views": 4
     },
     {
@@ -19,8 +19,8 @@
       "views": 3
     },
     {
-      "id": "first-visit-questions",
-      "views": 1
+      "id": "dental-anxiety-first-step",
+      "views": 3
     }
   ]
 }
