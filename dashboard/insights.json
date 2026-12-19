@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-18T20:16:28.097Z",
+  "generatedAt": "2026-12-19T20:16:31.338Z",
   "note": "ブログ記事の自動作成が参照するデータ。検索キーワードと記事ごとの閲覧数のみ（費用・訪問者数の合計は dashboard/data.enc 側）",
   "gscRange": {
-    "start": "2026-11-20",
-    "end": "2026-12-17"
+    "start": "2026-11-21",
+    "end": "2026-12-18"
   },
   "searchQueries": [
     {
       "query": "みのる歯科",
       "clicks": 7,
-      "impressions": 60,
+      "impressions": 63,
       "position": 4.5
     },
     {
@@ -33,13 +33,13 @@
     {
       "query": "東松山 歯医者",
       "clicks": 1,
-      "impressions": 47,
-      "position": 14.4
+      "impressions": 56,
+      "position": 14.2
     },
     {
       "query": "東松山 歯科",
       "clicks": 1,
-      "impressions": 45,
+      "impressions": 48,
       "position": 23.2
     },
     {
@@ -47,12 +47,6 @@
       "clicks": 1,
       "impressions": 27,
       "position": 5.1
-    },
-    {
-      "query": "東松山市 歯科",
-      "clicks": 1,
-      "impressions": 3,
-      "position": 1.3
     },
     {
       "query": "人間 歯 本数",
@@ -64,7 +58,7 @@
       "query": "東松山 歯医者 ランキング",
       "clicks": 0,
       "impressions": 28,
-      "position": 7.8
+      "position": 7.5
     },
     {
       "query": "歯医者",
@@ -73,16 +67,16 @@
       "position": 11.9
     },
     {
-      "query": "東松山市 歯医者",
-      "clicks": 0,
-      "impressions": 14,
-      "position": 18.2
-    },
-    {
       "query": "歯医者 東松山",
       "clicks": 0,
-      "impressions": 14,
-      "position": 18.3
+      "impressions": 16,
+      "position": 20.3
+    },
+    {
+      "query": "東松山市 歯医者",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 18.7
     },
     {
       "query": "東松山 歯医者 痛くない",
@@ -109,6 +103,12 @@
       "position": 4
     },
     {
+      "query": "東松山市 歯科医院 おすすめ",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 17.8
+    },
+    {
       "query": "東松山歯医者",
       "clicks": 0,
       "impressions": 4,
@@ -131,12 +131,6 @@
       "clicks": 0,
       "impressions": 3,
       "position": 2.3
-    },
-    {
-      "query": "東松山市 歯科医院 おすすめ",
-      "clicks": 0,
-      "impressions": 3,
-      "position": 18
     },
     {
       "query": "東松山市歯医者",
@@ -253,6 +247,18 @@
       "position": 1
     },
     {
+      "query": "60歳歯の本数",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "query": "6歳",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 2
+    },
+    {
       "query": "70歳 歯の本数",
       "clicks": 0,
       "impressions": 1,
@@ -299,42 +305,43 @@
       "clicks": 0,
       "impressions": 1,
       "position": 74
-    },
-    {
-      "query": "みのり歯科",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 1
     }
   ],
   "searchPages": [
     {
       "page": "/",
       "title": null,
-      "clicks": 34,
-      "impressions": 559,
-      "position": 10.6
+      "clicks": 33,
+      "impressions": 578,
+      "position": 10.8
     },
     {
       "page": "/blog/remaining-teeth-by-age/",
       "title": "歯は何歳で何本残る？年齢別の平均本数【令和6年調査】",
       "clicks": 3,
-      "impressions": 214,
-      "position": 8.3
+      "impressions": 251,
+      "position": 7.9
     },
     {
       "page": "/blog/dental-anxiety-first-step/",
       "title": "歯医者が怖い方へ｜不安の伝え方と最初の一歩",
       "clicks": 1,
-      "impressions": 6,
-      "position": 17
+      "impressions": 7,
+      "position": 15.7
     },
     {
       "page": "/blog/toothbrush-selection-guide/",
       "title": "歯ブラシの選び方｜硬さ・ヘッド・電動の違いと交換の目安",
       "clicks": 0,
-      "impressions": 23,
-      "position": 7.3
+      "impressions": 26,
+      "position": 7.5
+    },
+    {
+      "page": "/blog/dental-terms-glossary/",
+      "title": "歯医者でよく聞く言葉｜インレー・スケーリング・根管治療の意味",
+      "clicks": 0,
+      "impressions": 14,
+      "position": 11.5
     },
     {
       "page": "/blog/dental-medical-expense-deduction/",
@@ -344,18 +351,11 @@
       "position": 11.5
     },
     {
-      "page": "/blog/dental-terms-glossary/",
-      "title": "歯医者でよく聞く言葉｜インレー・スケーリング・根管治療の意味",
-      "clicks": 0,
-      "impressions": 12,
-      "position": 12
-    },
-    {
       "page": "/blog/denture-chewing-power/",
       "title": "入れ歯になると、どのくらい噛めなくなる？",
       "clicks": 0,
-      "impressions": 12,
-      "position": 2.8
+      "impressions": 11,
+      "position": 2.5
     },
     {
       "page": "/blog.html",
@@ -365,18 +365,18 @@
       "position": 8.9
     },
     {
+      "page": "/blog/child-finishing-brushing-guide/",
+      "title": "子どもの仕上げ磨きはいつまで？年齢別の進め方とフッ素の量",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 15.8
+    },
+    {
       "page": "/blog/proper-brushing/",
       "title": "正しい歯磨きの方法と注意点",
       "clicks": 0,
       "impressions": 8,
-      "position": 54.5
-    },
-    {
-      "page": "/blog/child-finishing-brushing-guide/",
-      "title": "子どもの仕上げ磨きはいつまで？年齢別の進め方とフッ素の量",
-      "clicks": 0,
-      "impressions": 7,
-      "position": 17.7
+      "position": 64.1
     }
   ],
   "blogPageViews": [
