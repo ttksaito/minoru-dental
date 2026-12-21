@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-20T20:16:31.066Z",
+  "generatedAt": "2026-12-21T20:16:31.517Z",
   "note": "ブログ記事の自動作成が参照するデータ。検索キーワードと記事ごとの閲覧数のみ（費用・訪問者数の合計は dashboard/data.enc 側）",
   "gscRange": {
-    "start": "2026-11-22",
-    "end": "2026-12-19"
+    "start": "2026-11-23",
+    "end": "2026-12-20"
   },
   "searchQueries": [
     {
       "query": "みのる歯科",
-      "clicks": 7,
+      "clicks": 6,
       "impressions": 64,
-      "position": 4.4
+      "position": 4.7
     },
     {
       "query": "近くの歯医者",
@@ -28,25 +28,25 @@
       "query": "みのる歯科医院",
       "clicks": 2,
       "impressions": 7,
-      "position": 3.7
+      "position": 4.4
     },
     {
       "query": "東松山 歯医者",
       "clicks": 1,
-      "impressions": 53,
-      "position": 13.5
+      "impressions": 54,
+      "position": 13.9
     },
     {
       "query": "東松山 歯科",
       "clicks": 1,
-      "impressions": 49,
-      "position": 23.1
+      "impressions": 50,
+      "position": 23.3
     },
     {
       "query": "東松山 歯医者 ランキング 高 評価",
       "clicks": 1,
-      "impressions": 27,
-      "position": 4.8
+      "impressions": 26,
+      "position": 4.9
     },
     {
       "query": "人間 歯 本数",
@@ -57,8 +57,8 @@
     {
       "query": "東松山 歯医者 ランキング",
       "clicks": 0,
-      "impressions": 27,
-      "position": 7.1
+      "impressions": 25,
+      "position": 6.6
     },
     {
       "query": "歯医者",
@@ -70,7 +70,7 @@
       "query": "東松山市 歯医者",
       "clicks": 0,
       "impressions": 14,
-      "position": 19.9
+      "position": 21.6
     },
     {
       "query": "歯医者 東松山",
@@ -175,6 +175,12 @@
       "position": 4.5
     },
     {
+      "query": "みのる歯科クリニック",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 16
+    },
+    {
       "query": "入れ歯 何歳から 平均",
       "clicks": 0,
       "impressions": 2,
@@ -205,16 +211,16 @@
       "position": 4
     },
     {
+      "query": "歯 本数 年齢",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 34.5
+    },
+    {
       "query": "歯医者 定休日",
       "clicks": 0,
       "impressions": 2,
       "position": 1
-    },
-    {
-      "query": "虫歯",
-      "clicks": 0,
-      "impressions": 2,
-      "position": 6.5
     },
     {
       "query": "虫歯治療と医療費控除",
@@ -265,10 +271,16 @@
       "position": 66
     },
     {
-      "query": "うさぎ歯科 予約",
+      "query": "70歳歯の本数",
       "clicks": 0,
       "impressions": 1,
-      "position": 2
+      "position": 92
+    },
+    {
+      "query": "80歳 歯の本数 平均",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 55
     },
     {
       "query": "おすすめある？",
@@ -293,62 +305,50 @@
       "clicks": 0,
       "impressions": 1,
       "position": 39
-    },
-    {
-      "query": "みうら歯科クリニック",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 11
-    },
-    {
-      "query": "みのりの歯科",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 74
     }
   ],
   "searchPages": [
     {
       "page": "/",
       "title": null,
-      "clicks": 32,
-      "impressions": 568,
-      "position": 10.7
+      "clicks": 31,
+      "impressions": 558,
+      "position": 11
     },
     {
       "page": "/blog/remaining-teeth-by-age/",
       "title": "歯は何歳で何本残る？年齢別の平均本数【令和6年調査】",
       "clicks": 3,
-      "impressions": 277,
-      "position": 7.6
+      "impressions": 316,
+      "position": 8.1
     },
     {
       "page": "/blog/dental-anxiety-first-step/",
       "title": "歯医者が怖い方へ｜不安の伝え方と最初の一歩",
       "clicks": 1,
-      "impressions": 7,
-      "position": 15.7
+      "impressions": 8,
+      "position": 14.4
     },
     {
       "page": "/blog/toothbrush-selection-guide/",
       "title": "歯ブラシの選び方｜硬さ・ヘッド・電動の違いと交換の目安",
       "clicks": 0,
-      "impressions": 27,
+      "impressions": 30,
       "position": 7.5
-    },
-    {
-      "page": "/blog/dental-terms-glossary/",
-      "title": "歯医者でよく聞く言葉｜インレー・スケーリング・根管治療の意味",
-      "clicks": 0,
-      "impressions": 16,
-      "position": 11.1
     },
     {
       "page": "/blog/dental-medical-expense-deduction/",
       "title": "歯の治療費は医療費控除になる？年内に確認したいこと",
       "clicks": 0,
-      "impressions": 14,
-      "position": 11.2
+      "impressions": 17,
+      "position": 10.5
+    },
+    {
+      "page": "/blog/dental-terms-glossary/",
+      "title": "歯医者でよく聞く言葉｜インレー・スケーリング・根管治療の意味",
+      "clicks": 0,
+      "impressions": 17,
+      "position": 10.7
     },
     {
       "page": "/blog.html",
@@ -365,25 +365,25 @@
       "position": 22
     },
     {
-      "page": "/blog/denture-chewing-power/",
-      "title": "入れ歯になると、どのくらい噛めなくなる？",
-      "clicks": 0,
-      "impressions": 10,
-      "position": 2.4
-    },
-    {
       "page": "/blog/proper-brushing/",
       "title": "正しい歯磨きの方法と注意点",
       "clicks": 0,
-      "impressions": 8,
-      "position": 64.1
+      "impressions": 9,
+      "position": 64.8
+    },
+    {
+      "page": "/blog/denture-chewing-power/",
+      "title": "入れ歯になると、どのくらい噛めなくなる？",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 2.6
     }
   ],
   "blogPageViews": [
     {
       "path": "/blog/remaining-teeth-by-age/",
       "title": "歯は何歳で何本残る？年齢別の平均本数【令和6年調査】",
-      "pageViews": 9
+      "pageViews": 10
     },
     {
       "path": "/blog/choosing-dentist-higashimatsuyama/",
