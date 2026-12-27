@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-26T20:16:31.340Z",
+  "generatedAt": "2026-12-27T20:16:34.538Z",
   "note": "ブログ記事の自動作成が参照するデータ。検索キーワードと記事ごとの閲覧数のみ（費用・訪問者数の合計は dashboard/data.enc 側）",
   "gscRange": {
-    "start": "2026-11-28",
-    "end": "2026-12-25"
+    "start": "2026-11-29",
+    "end": "2026-12-26"
   },
   "searchQueries": [
     {
       "query": "みのる歯科",
-      "clicks": 6,
-      "impressions": 63,
-      "position": 4.5
+      "clicks": 5,
+      "impressions": 66,
+      "position": 4.2
     },
     {
       "query": "近くの歯医者",
@@ -21,8 +21,8 @@
     {
       "query": "東松山 歯医者",
       "clicks": 3,
-      "impressions": 60,
-      "position": 16.7
+      "impressions": 63,
+      "position": 16.5
     },
     {
       "query": "みのる歯科医院",
@@ -39,14 +39,20 @@
     {
       "query": "東松山 歯科",
       "clicks": 1,
-      "impressions": 54,
+      "impressions": 55,
       "position": 23.4
     },
     {
       "query": "東松山 歯医者 ランキング 高 評価",
       "clicks": 1,
-      "impressions": 30,
-      "position": 5.7
+      "impressions": 29,
+      "position": 5.8
+    },
+    {
+      "query": "歯医者 東松山",
+      "clicks": 1,
+      "impressions": 19,
+      "position": 14.1
     },
     {
       "query": "東松山歯医者",
@@ -69,20 +75,14 @@
     {
       "query": "歯医者",
       "clicks": 0,
-      "impressions": 15,
-      "position": 9.7
+      "impressions": 16,
+      "position": 9.3
     },
     {
       "query": "東松山市 歯医者",
       "clicks": 0,
-      "impressions": 13,
-      "position": 25
-    },
-    {
-      "query": "歯医者 東松山",
-      "clicks": 0,
-      "impressions": 12,
-      "position": 21.3
+      "impressions": 14,
+      "position": 25.1
     },
     {
       "query": "東松山 歯医者 痛くない",
@@ -115,22 +115,28 @@
       "position": 10
     },
     {
-      "query": "東松山市 歯科医院 おすすめ",
-      "clicks": 0,
-      "impressions": 4,
-      "position": 15.5
-    },
-    {
       "query": "東松山歯科",
       "clicks": 0,
       "impressions": 4,
       "position": 16.5
     },
     {
+      "query": "みのるしか",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 3.3
+    },
+    {
       "query": "小児歯科",
       "clicks": 0,
       "impressions": 3,
       "position": 2.3
+    },
+    {
+      "query": "東松山市 歯科医院 おすすめ",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 17.7
     },
     {
       "query": "東松山市歯医者",
@@ -151,22 +157,10 @@
       "position": 1
     },
     {
-      "query": "こども 虫歯 予防",
-      "clicks": 0,
-      "impressions": 2,
-      "position": 15
-    },
-    {
       "query": "みつる歯科",
       "clicks": 0,
       "impressions": 2,
       "position": 43.5
-    },
-    {
-      "query": "みのるしか",
-      "clicks": 0,
-      "impressions": 2,
-      "position": 4.5
     },
     {
       "query": "みのる歯科クリニック",
@@ -181,6 +175,12 @@
       "position": 10
     },
     {
+      "query": "年末年始 歯医者",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 11
+    },
+    {
       "query": "東松山 歯医者 おすすめ",
       "clicks": 0,
       "impressions": 2,
@@ -191,6 +191,12 @@
       "clicks": 0,
       "impressions": 2,
       "position": 34.5
+    },
+    {
+      "query": "歯みがき",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 10.5
     },
     {
       "query": "歯医者 定休日",
@@ -233,6 +239,12 @@
       "clicks": 0,
       "impressions": 2,
       "position": 10.5
+    },
+    {
+      "query": "電動歯ブラシ 選び方",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 5
     },
     {
       "query": "20代",
@@ -293,33 +305,21 @@
       "clicks": 0,
       "impressions": 1,
       "position": 32
-    },
-    {
-      "query": "この辺の歯科医院",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 1
-    },
-    {
-      "query": "はいしゃ",
-      "clicks": 0,
-      "impressions": 1,
-      "position": 39
     }
   ],
   "searchPages": [
     {
       "page": "/",
       "title": null,
-      "clicks": 32,
-      "impressions": 589,
-      "position": 11.1
+      "clicks": 34,
+      "impressions": 615,
+      "position": 11
     },
     {
       "page": "/blog/remaining-teeth-by-age/",
       "title": "歯は何歳で何本残る？年齢別の平均本数【令和6年調査】",
       "clicks": 4,
-      "impressions": 478,
+      "impressions": 496,
       "position": 8.1
     },
     {
@@ -333,15 +333,15 @@
       "page": "/blog/toothbrush-selection-guide/",
       "title": "歯ブラシの選び方｜硬さ・ヘッド・電動の違いと交換の目安",
       "clicks": 0,
-      "impressions": 46,
-      "position": 8.1
+      "impressions": 50,
+      "position": 8
     },
     {
       "page": "/blog/year-end-dental-checklist/",
       "title": "年末年始の前に歯医者へ｜休診中に困らないための準備と東松山の連絡先",
       "clicks": 0,
-      "impressions": 28,
-      "position": 10.9
+      "impressions": 32,
+      "position": 10.5
     },
     {
       "page": "/blog/dental-terms-glossary/",
@@ -354,8 +354,8 @@
       "page": "/blog/child-finishing-brushing-guide/",
       "title": "子どもの仕上げ磨きはいつまで？年齢別の進め方とフッ素の量",
       "clicks": 0,
-      "impressions": 19,
-      "position": 25.3
+      "impressions": 20,
+      "position": 24.6
     },
     {
       "page": "/blog/dental-medical-expense-deduction/",
@@ -369,7 +369,7 @@
       "title": "正しい歯磨きの方法と注意点",
       "clicks": 0,
       "impressions": 13,
-      "position": 60
+      "position": 56.2
     },
     {
       "page": "/blog.html",
@@ -383,7 +383,7 @@
     {
       "path": "/blog/remaining-teeth-by-age/",
       "title": "歯は何歳で何本残る？年齢別の平均本数【令和6年調査】",
-      "pageViews": 15
+      "pageViews": 16
     },
     {
       "path": "/blog/year-end-dental-checklist/",
