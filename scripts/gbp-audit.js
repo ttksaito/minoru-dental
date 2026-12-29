@@ -28,7 +28,12 @@ async function main() {
 
   const accounts = await get('https://mybusinessaccountmanagement.googleapis.com/v1/accounts');
   const account = accounts.accounts?.[0]?.name;
-  const id = (GBP_LOCATION_ID || '').replace(/^locations\//, '');
+  let id = (GBP_LOCATION_ID || '').replace(/^locations\//, '');
+  if (!id && account) {
+    const list = await get(`https://mybusinessbusinessinformation.googleapis.com/v1/${account}/locations?readMask=name,title&pageSize=10`);
+    id = (list.locations?.[0]?.name || '').replace(/^locations\//, '');
+  }
+  if (!id) throw new Error(`ロケーションが見つからない: ${JSON.stringify(accounts).slice(0, 300)}`);
   const readMask = 'name,title,categories,storefrontAddress,phoneNumbers,websiteUri,regularHours,specialHours,moreHours,serviceArea,profile,openInfo,metadata,serviceItems,labels';
   const loc = await get(`https://mybusinessbusinessinformation.googleapis.com/v1/locations/${id}?readMask=${readMask}`);
   if (loc.error) throw new Error(`ロケーション取得に失敗: ${loc.error}`);
