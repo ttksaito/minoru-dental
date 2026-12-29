@@ -4,12 +4,14 @@
  * 実行: GitHub Actions「ビジネスプロフィールの更新」（gbp-update.yml）→ Run workflow（field を選ぶ）
  *   specialHours … docs/ops/gbp/special-hours.json（年末年始・祝日の休診、午前のみの日）
  *   regularHours … docs/ops/gbp/regular-hours.json（通常の診療時間）
+ *   profile      … docs/ops/gbp/profile.json（説明文）
+ *   serviceItems … docs/ops/gbp/services.json（サービス。一覧で丸ごと置き換わる）
  *   attributes   … docs/ops/gbp/attributes.json（要予約・支払い方法など。書いた属性だけ書き換える）
  * 書き換え前後の値をログに出す。認証は gbp-audit.js と同じ
  */
 const fs = require('fs');
 const { GBP_CLIENT_ID, GBP_CLIENT_SECRET, GBP_REFRESH_TOKEN, GBP_LOCATION_ID, FIELD } = process.env;
-const FILES = { specialHours: 'docs/ops/gbp/special-hours.json', regularHours: 'docs/ops/gbp/regular-hours.json', attributes: 'docs/ops/gbp/attributes.json' };
+const FILES = { specialHours: 'docs/ops/gbp/special-hours.json', regularHours: 'docs/ops/gbp/regular-hours.json', attributes: 'docs/ops/gbp/attributes.json', profile: 'docs/ops/gbp/profile.json', serviceItems: 'docs/ops/gbp/services.json' };
 
 async function main() {
   const file = FILES[FIELD];

@@ -1,0 +1,71 @@
+{
+  "note": "Google ビジネスプロフィールのサービス。この一覧で丸ごと置き換わる。反映は「ビジネスプロフィールの更新」で field=serviceItems",
+  "serviceItems": [
+    {
+      "freeFormServiceItem": {
+        "category": "categories/gcid:dentist",
+        "label": {
+          "displayName": "虫歯治療",
+          "description": "虫歯の治療から詰め物・被せ物まで。できるだけ削る量を抑えた治療を心がけています",
+          "languageCode": "ja"
+        }
+      }
+    },
+    {
+      "freeFormServiceItem": {
+        "category": "categories/gcid:dentist",
+        "label": {
+          "displayName": "歯の痛みの相談",
+          "description": "しみる・噛むと痛いなどの症状をご相談ください。予約制のため、まずはお電話を",
+          "languageCode": "ja"
+        }
+      }
+    },
+    {
+      "freeFormServiceItem": {
+        "category": "categories/gcid:dentist",
+        "label": {
+          "displayName": "小児歯科",
+          "description": "お子さまの虫歯の治療と予防。フッ素塗布やシーラントも行っています",
+          "languageCode": "ja"
+        }
+      }
+    },
+    {
+      "freeFormServiceItem": {
+        "category": "categories/gcid:dentist",
+        "label": {
+          "displayName": "親知らずの抜歯",
+          "description": "親知らずの抜歯のほか、口内炎や顎関節症の相談にも対応しています",
+          "languageCode": "ja"
+        }
+      }
+    },
+    {
+      "freeFormServiceItem": {
+        "category": "categories/gcid:dentist",
+        "label": {
+          "displayName": "定期検診・クリーニング",
+          "description": "虫歯や歯周病のチェックと、歯石の除去・クリーニング",
+          "languageCode": "ja"
+        }
+      }
+    },
+    {
+      "freeFormServiceItem": {
+        "category": "categories/gcid:dentist",
+        "label": {
+          "displayName": "歯周病の治療・予防",
+          "description": "歯ぐきの腫れや出血のご相談、歯周病の予防とケアの指導",
+          "languageCode": "ja"
+        }
+      }
+    },
+    {
+      "structuredServiceItem": {
+        "serviceTypeId": "job_type_id:teeth_whitening",
+        "description": "ホワイトニングのご相談"
+      }
+    }
+  ]
+}
