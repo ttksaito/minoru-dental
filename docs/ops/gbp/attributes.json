@@ -1,14 +1,55 @@
 {
-  "note": "Google ビジネスプロフィールの属性。ここに書いた属性だけを書き換える（駐車場など書いていない属性はそのまま）。反映は GitHub Actions「ビジネスプロフィールの更新」で field=attributes。車椅子・支払いは 2026-12-29 に運営者に確認",
+  "note": "Google ビジネスプロフィールの属性。ここに書いた属性だけを書き換える（駐車場など書いていない属性はそのまま）。反映は GitHub Actions「ビジネスプロフィールの更新」で field=attributes。車椅子・支払いは 2026-12-29 に運営者に確認。url_line（LINE 対応）は lin.ee の短縮 URL だと INVALID_THIRD_PARTY_MESSAGING_URL で拒否されるため未登録（line.me/R/ti/p/@ID 形式なら通る可能性）",
   "attributes": [
-    { "name": "attributes/requires_appointments", "values": [true] },
-    { "name": "attributes/offers_pediatric_care", "values": [true] },
-    { "name": "attributes/offers_cosmetic_dentistry", "values": [true] },
-    { "name": "attributes/requires_cash_only", "values": [true] },
-    { "name": "attributes/has_wheelchair_accessible_entrance", "values": [false] },
-    { "name": "attributes/has_wheelchair_accessible_parking", "values": [false] },
-    { "name": "attributes/has_wheelchair_accessible_restroom", "values": [false] },
-    { "name": "attributes/url_line", "uriValues": [{ "uri": "https://lin.ee/zFdXAeb" }] },
-    { "name": "attributes/url_appointment", "uriValues": [{ "uri": "https://lin.ee/zFdXAeb" }] }
+    {
+      "name": "attributes/requires_appointments",
+      "values": [
+        true
+      ]
+    },
+    {
+      "name": "attributes/offers_pediatric_care",
+      "values": [
+        true
+      ]
+    },
+    {
+      "name": "attributes/offers_cosmetic_dentistry",
+      "values": [
+        true
+      ]
+    },
+    {
+      "name": "attributes/requires_cash_only",
+      "values": [
+        true
+      ]
+    },
+    {
+      "name": "attributes/has_wheelchair_accessible_entrance",
+      "values": [
+        false
+      ]
+    },
+    {
+      "name": "attributes/has_wheelchair_accessible_parking",
+      "values": [
+        false
+      ]
+    },
+    {
+      "name": "attributes/has_wheelchair_accessible_restroom",
+      "values": [
+        false
+      ]
+    },
+    {
+      "name": "attributes/url_appointment",
+      "uriValues": [
+        {
+          "uri": "https://lin.ee/zFdXAeb"
+        }
+      ]
+    }
   ]
 }
