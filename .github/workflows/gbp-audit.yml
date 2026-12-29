@@ -1,0 +1,21 @@
+name: ビジネスプロフィールの点検
+
+# 登録内容を読み取ってログに出すだけ（変更はしない）。scripts/gbp-audit.js
+on:
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: プロフィールを読み取る
+        env:
+          GBP_LOCATION_ID: ${{ vars.GBP_LOCATION_ID }}
+          GBP_CLIENT_ID: ${{ secrets.GBP_CLIENT_ID }}
+          GBP_CLIENT_SECRET: ${{ secrets.GBP_CLIENT_SECRET }}
+          GBP_REFRESH_TOKEN: ${{ secrets.GBP_REFRESH_TOKEN }}
+        run: node scripts/gbp-audit.js
