@@ -186,12 +186,13 @@
     {
       "id": "2027-01-09",
       "date": "2027-01-09",
-      "title": "Google 広告の継続確認",
+      "title": "Google 広告の継続確認・診療内容の見出し変更の再確認",
       "summary": "12/05 にスマート アシスト継続と決めた広告が、電話・LINE につながり続けているかを確かめる日。",
       "goals": [
         "広告経由の電話・LINE が月 2 件以上あるか",
         "検索パートナー経由が少数のままか",
-        "マップからの通話がさらに減っていないか"
+        "マップからの通話がさらに減っていないか",
+        "「東松山 歯医者」「東松山市 歯医者」が 10 位以内に届いたか（12/29 時点 18.2 位・25.3 位）"
       ],
       "steps": [
         {
@@ -201,12 +202,20 @@
         {
           "who": "Claude",
           "text": "12/05 以降の数字と管理画面（通話・ローカル アクション・検索語句）で「継続 / 移行」を判定 → TODO.md 更新"
+        },
+        {
+          "who": "Claude",
+          "text": "2 つ目のプロンプトで SEO を再確認: 12/05 以降と直近 14 日の順位を 12/29 の数字と比べる → TODO.md 更新"
         }
       ],
       "docs": [
         {
           "label": "Google 広告の継続確認（手順書）",
           "url": "https://github.com/ttksaito/minoru-dental/blob/main/docs/ops/2027-01-09-google-ads-check.md"
+        },
+        {
+          "label": "診療内容の見出し変更の効果確認（手順書）",
+          "url": "https://github.com/ttksaito/minoru-dental/blob/main/docs/ops/2026-12-26-services-seo-check.md"
         }
       ],
       "sections": [
@@ -232,6 +241,39 @@
           "metrics": [
             {
               "type": "gbp_compare"
+            }
+          ]
+        },
+        {
+          "title": "SEO: 地名入りの検索が 1 ページ目に届いたか（再確認）",
+          "rule": "直近 14 日の平均順位（表示回数で重みづけ）が 10 位以内なら達成。届かなければトップの修正は打ち止め、ブログとビジネスプロフィールに軸足",
+          "metrics": [
+            {
+              "type": "gsc_query",
+              "query": "東松山 歯医者",
+              "baseline": {
+                "label": "12/29 時点",
+                "position": 18.2
+              },
+              "targetPosition": 10
+            },
+            {
+              "type": "gsc_query",
+              "query": "東松山市 歯医者",
+              "baseline": {
+                "label": "12/29 時点",
+                "position": 25.3
+              },
+              "targetPosition": 10
+            },
+            {
+              "type": "gsc_query",
+              "query": "歯医者 東松山",
+              "baseline": {
+                "label": "12/29 時点",
+                "position": 9.6
+              },
+              "targetPosition": 10
             }
           ]
         }
