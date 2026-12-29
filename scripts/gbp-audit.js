@@ -64,7 +64,7 @@ async function main() {
     attributesSet: attrs.error ? attrs.error : (attrs.attributes || []).map((a) => `${a.name.split('/').pop()}=${JSON.stringify(a.values ?? a.repeatedEnumValue ?? a.uriValues)}`),
     attributesAvailable: avail.error ? avail.error : (avail.attributeMetadata || []).map((m) => `${m.parent}（${m.displayName}）`),
     media: media.error ? media.error : { total: media.totalMediaItemCount ?? (media.mediaItems || []).length, byCategory: (media.mediaItems || []).reduce((a, m) => ((a[m.locationAssociation?.category || 'その他'] = (a[m.locationAssociation?.category || 'その他'] || 0) + 1), a), {}) },
-    reviews: reviews.error ? reviews.error : { total: reviews.totalReviewCount, average: reviews.averageRating, unanswered: (reviews.reviews || []).filter((r) => !r.reviewReply).length, list: (reviews.reviews || []).map((r) => ({ date: r.createTime?.slice(0, 10), star: r.starRating, replied: !!r.reviewReply })) },
+    reviews: reviews.error ? reviews.error : { total: reviews.totalReviewCount, average: reviews.averageRating, unanswered: (reviews.reviews || []).filter((r) => !r.reviewReply).length, list: (reviews.reviews || []).map((r) => ({ id: r.reviewId, date: r.createTime?.slice(0, 10), star: r.starRating, replied: !!r.reviewReply, comment: r.comment || null })) },
     posts: posts.error ? posts.error : (posts.localPosts || []).map((p) => ({ date: p.createTime?.slice(0, 10), type: p.topicType, state: p.state, text: (p.summary || '').slice(0, 40) })),
   };
   // カテゴリで選べるサービスと、追加カテゴリの候補（歯科関連）
