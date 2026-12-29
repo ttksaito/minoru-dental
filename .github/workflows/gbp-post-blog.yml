@@ -1,0 +1,51 @@
+name: ブログをビジネスプロフィールに投稿
+
+# ブログの自動ビルドが成功したら、まだ投稿していない記事をビジネスプロフィールの「投稿」に出す。
+# scripts/gbp-post-blog.js、投稿済みの記録は docs/ops/gbp/posted-blog.json
+on:
+  workflow_run:
+    workflows: ['ブログの自動ビルド']
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 投稿せず、投稿する内容だけ表示する
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gbp-post-blog
+  cancel-in-progress: false
+
+jobs:
+  post:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: 未投稿の記事を投稿する
+        env:
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '' }}
+          GBP_LOCATION_ID: ${{ vars.GBP_LOCATION_ID }}
+          GBP_CLIENT_ID: ${{ secrets.GBP_CLIENT_ID }}
+          GBP_CLIENT_SECRET: ${{ secrets.GBP_CLIENT_SECRET }}
+          GBP_REFRESH_TOKEN: ${{ secrets.GBP_REFRESH_TOKEN }}
+        run: node scripts/gbp-post-blog.js
+      - name: 投稿の記録をコミット
+        if: ${{ always() }}
+        run: |
+          git add docs/ops/gbp/posted-blog.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "ブログのビジネスプロフィール投稿を記録"
+          git pull --rebase origin main
+          git push

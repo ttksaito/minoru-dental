@@ -24,6 +24,9 @@ GitHub Actions（draft-article.yml）
 main にマージ → build-blog.yml が記事 HTML・一覧・sitemap を生成 → 本番に反映
    │
    ▼
+gbp-post-blog.yml がビジネスプロフィールの「投稿」に記事の紹介を出す（タイトル・要約・サムネイル・「詳細」ボタン。記録は docs/ops/gbp/posted-blog.json）
+   │
+   ▼
 翌朝 5〜6 時にダッシュボード更新。2〜4 週間後に「検索から来られたページ」で効果が見える
 ```
 

@@ -1,0 +1,21 @@
+{
+  "note": "ブログ記事をビジネスプロフィールに投稿した記録（scripts/gbp-post-blog.js が更新）。ここにない記事が次の実行で投稿される。2026-12-29 の仕組み導入時点の既存記事は「導入前」として投稿済み扱い",
+  "posted": {
+    "best-brushing-timing": "導入前",
+    "child-dental-care": "導入前",
+    "child-finishing-brushing-guide": "導入前",
+    "choosing-dentist-higashimatsuyama": "導入前",
+    "dental-anxiety-first-step": "導入前",
+    "dental-medical-expense-deduction": "導入前",
+    "dental-terms-glossary": "導入前",
+    "denture-chewing-power": "導入前",
+    "first-visit-questions": "導入前",
+    "higashimatsuyama-dental-checkup": "導入前",
+    "proper-brushing": "導入前",
+    "regular-checkup": "導入前",
+    "remaining-teeth-by-age": "導入前",
+    "sunday-dentist-higashimatsuyama": "導入前",
+    "toothbrush-selection-guide": "導入前",
+    "year-end-dental-checklist": "導入前"
+  }
+}
