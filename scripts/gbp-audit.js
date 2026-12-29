@@ -39,7 +39,7 @@ async function main() {
   if (loc.error) throw new Error(`ロケーション取得に失敗: ${loc.error}`);
   const attrs = await get(`https://mybusinessbusinessinformation.googleapis.com/v1/locations/${id}/attributes`);
   const cat = loc.categories?.primaryCategory?.name;
-  const avail = cat ? await get(`https://mybusinessbusinessinformation.googleapis.com/v1/attributes?parent=locations/${id}&languageCode=ja&pageSize=200`) : {};
+  const avail = cat ? await get(`https://mybusinessbusinessinformation.googleapis.com/v1/attributes?parent=locations/${id}&pageSize=200`) : {};
   const media = account ? await get(`https://mybusiness.googleapis.com/v4/${account}/locations/${id}/media?pageSize=100`) : { error: 'アカウントなし' };
   const reviews = account ? await get(`https://mybusiness.googleapis.com/v4/${account}/locations/${id}/reviews?pageSize=50`) : { error: 'アカウントなし' };
   const posts = account ? await get(`https://mybusiness.googleapis.com/v4/${account}/locations/${id}/localPosts?pageSize=20`) : { error: 'アカウントなし' };

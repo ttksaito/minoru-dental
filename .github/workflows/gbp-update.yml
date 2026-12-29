@@ -1,0 +1,27 @@
+name: ビジネスプロフィールの更新
+
+# docs/ops/gbp/ の JSON の内容でプロフィールの 1 項目を書き換える。scripts/gbp-update.js
+on:
+  workflow_dispatch:
+    inputs:
+      field:
+        description: 書き換える項目
+        type: choice
+        options: [specialHours, regularHours]
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: プロフィールを書き換える
+        env:
+          FIELD: ${{ inputs.field }}
+          GBP_LOCATION_ID: ${{ vars.GBP_LOCATION_ID }}
+          GBP_CLIENT_ID: ${{ secrets.GBP_CLIENT_ID }}
+          GBP_CLIENT_SECRET: ${{ secrets.GBP_CLIENT_SECRET }}
+          GBP_REFRESH_TOKEN: ${{ secrets.GBP_REFRESH_TOKEN }}
+        run: node scripts/gbp-update.js

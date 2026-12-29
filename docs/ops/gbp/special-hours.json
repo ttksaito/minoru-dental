@@ -1,0 +1,91 @@
+{
+  "note": "Google ビジネスプロフィールの特別営業時間。この一覧で丸ごと置き換わる（書いていない日は消える）。反映は GitHub Actions「ビジネスプロフィールの更新」で field=specialHours",
+  "specialHours": {
+    "specialHourPeriods": [
+      {
+        "startDate": {
+          "year": 2026,
+          "month": 12,
+          "day": 27
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2026,
+          "month": 12,
+          "day": 28
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2026,
+          "month": 12,
+          "day": 29
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2026,
+          "month": 12,
+          "day": 30
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2026,
+          "month": 12,
+          "day": 31
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 1,
+          "day": 1
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 1,
+          "day": 2
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 1,
+          "day": 3
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 1,
+          "day": 4
+        },
+        "openTime": {
+          "hours": 9,
+          "minutes": 30
+        },
+        "endDate": {
+          "year": 2027,
+          "month": 1,
+          "day": 4
+        },
+        "closeTime": {
+          "hours": 13,
+          "minutes": 0
+        }
+      }
+    ]
+  }
+}
