@@ -67,6 +67,17 @@ async function main() {
     reviews: reviews.error ? reviews.error : { total: reviews.totalReviewCount, average: reviews.averageRating, unanswered: (reviews.reviews || []).filter((r) => !r.reviewReply).length, list: (reviews.reviews || []).map((r) => ({ date: r.createTime?.slice(0, 10), star: r.starRating, replied: !!r.reviewReply })) },
     posts: posts.error ? posts.error : (posts.localPosts || []).map((p) => ({ date: p.createTime?.slice(0, 10), type: p.topicType, state: p.state, text: (p.summary || '').slice(0, 40) })),
   };
+  // カテゴリで選べるサービスと、追加カテゴリの候補（歯科関連）
+  if (cat) {
+    const full = await get(`https://mybusinessbusinessinformation.googleapis.com/v1/categories:batchGet?names=${cat}&languageCode=ja&regionCode=JP&view=FULL`);
+    out.serviceTypesAvailable = full.error ? full.error : (full.categories?.[0]?.serviceTypes || []).map((x) => `${x.serviceTypeId}（${x.displayName}）`);
+  }
+  const cands = [];
+  for (const q of ['歯', '口腔', '矯正', 'インプラント']) {
+    const r = await get(`https://mybusinessbusinessinformation.googleapis.com/v1/categories?regionCode=JP&languageCode=ja&view=BASIC&pageSize=50&filter=${encodeURIComponent(`displayName=${q}`)}`);
+    if (r.error) cands.push(r.error); else for (const c of r.categories || []) cands.push(`${c.name}（${c.displayName}）`);
+  }
+  out.categoryCandidates = [...new Set(cands)];
   console.log(JSON.stringify(out, null, 2));
 }
 
