@@ -4,11 +4,12 @@
  * 実行: GitHub Actions「ビジネスプロフィールの更新」（gbp-update.yml）→ Run workflow（field を選ぶ）
  *   specialHours … docs/ops/gbp/special-hours.json（年末年始・祝日の休診、午前のみの日）
  *   regularHours … docs/ops/gbp/regular-hours.json（通常の診療時間）
+ *   attributes   … docs/ops/gbp/attributes.json（要予約・支払い方法など。書いた属性だけ書き換える）
  * 書き換え前後の値をログに出す。認証は gbp-audit.js と同じ
  */
 const fs = require('fs');
 const { GBP_CLIENT_ID, GBP_CLIENT_SECRET, GBP_REFRESH_TOKEN, GBP_LOCATION_ID, FIELD } = process.env;
-const FILES = { specialHours: 'docs/ops/gbp/special-hours.json', regularHours: 'docs/ops/gbp/regular-hours.json' };
+const FILES = { specialHours: 'docs/ops/gbp/special-hours.json', regularHours: 'docs/ops/gbp/regular-hours.json', attributes: 'docs/ops/gbp/attributes.json' };
 
 async function main() {
   const file = FILES[FIELD];
@@ -36,6 +37,14 @@ async function main() {
     id = list.locations[0].name.replace(/^locations\//, '');
   }
   const base = `https://mybusinessbusinessinformation.googleapis.com/v1/locations/${id}`;
+  if (FIELD === 'attributes') {
+    const before = await call(`${base}/attributes`);
+    console.log('変更前:', JSON.stringify(before.attributes ?? null));
+    const mask = value.map((a) => a.name).join(',');
+    const after = await call(`${base}/attributes?attributeMask=${encodeURIComponent(mask)}`, { method: 'PATCH', body: JSON.stringify({ name: `locations/${id}/attributes`, attributes: value }) });
+    console.log('変更後:', JSON.stringify(after.attributes ?? null));
+    return;
+  }
   const before = await call(`${base}?readMask=${FIELD}`);
   console.log('変更前:', JSON.stringify(before[FIELD] ?? null));
   const after = await call(`${base}?updateMask=${FIELD}`, { method: 'PATCH', body: JSON.stringify({ [FIELD]: value }) });

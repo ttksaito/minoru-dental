@@ -7,7 +7,7 @@ on:
       field:
         description: 書き換える項目
         type: choice
-        options: [specialHours, regularHours]
+        options: [specialHours, regularHours, attributes]
 
 jobs:
   update:
