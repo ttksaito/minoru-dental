@@ -1,0 +1,127 @@
+{
+  "note": "Google ビジネスプロフィールの通常の診療時間。サイト（index.html の openingHours）と一致させる。反映は GitHub Actions「ビジネスプロフィールの更新」で field=regularHours",
+  "regularHours": {
+    "periods": [
+      {
+        "openDay": "MONDAY",
+        "openTime": {
+          "hours": 9,
+          "minutes": 30
+        },
+        "closeDay": "MONDAY",
+        "closeTime": {
+          "hours": 13,
+          "minutes": 0
+        }
+      },
+      {
+        "openDay": "MONDAY",
+        "openTime": {
+          "hours": 14,
+          "minutes": 30
+        },
+        "closeDay": "MONDAY",
+        "closeTime": {
+          "hours": 18,
+          "minutes": 30
+        }
+      },
+      {
+        "openDay": "TUESDAY",
+        "openTime": {
+          "hours": 9,
+          "minutes": 30
+        },
+        "closeDay": "TUESDAY",
+        "closeTime": {
+          "hours": 13,
+          "minutes": 0
+        }
+      },
+      {
+        "openDay": "TUESDAY",
+        "openTime": {
+          "hours": 14,
+          "minutes": 30
+        },
+        "closeDay": "TUESDAY",
+        "closeTime": {
+          "hours": 18,
+          "minutes": 30
+        }
+      },
+      {
+        "openDay": "WEDNESDAY",
+        "openTime": {
+          "hours": 9,
+          "minutes": 30
+        },
+        "closeDay": "WEDNESDAY",
+        "closeTime": {
+          "hours": 13,
+          "minutes": 0
+        }
+      },
+      {
+        "openDay": "WEDNESDAY",
+        "openTime": {
+          "hours": 14,
+          "minutes": 30
+        },
+        "closeDay": "WEDNESDAY",
+        "closeTime": {
+          "hours": 18,
+          "minutes": 30
+        }
+      },
+      {
+        "openDay": "FRIDAY",
+        "openTime": {
+          "hours": 9,
+          "minutes": 30
+        },
+        "closeDay": "FRIDAY",
+        "closeTime": {
+          "hours": 13,
+          "minutes": 0
+        }
+      },
+      {
+        "openDay": "FRIDAY",
+        "openTime": {
+          "hours": 14,
+          "minutes": 30
+        },
+        "closeDay": "FRIDAY",
+        "closeTime": {
+          "hours": 18,
+          "minutes": 30
+        }
+      },
+      {
+        "openDay": "SATURDAY",
+        "openTime": {
+          "hours": 9,
+          "minutes": 30
+        },
+        "closeDay": "SATURDAY",
+        "closeTime": {
+          "hours": 13,
+          "minutes": 0
+        }
+      },
+      {
+        "openDay": "SATURDAY",
+        "openTime": {
+          "hours": 14,
+          "minutes": 30
+        },
+        "closeDay": "SATURDAY",
+        "closeTime": {
+          "hours": 17,
+          "minutes": 0
+        }
+      }
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "note": "Google ビジネスプロフィールの特別営業時間。この一覧で丸ごと置き換わる（書いていない日は消える）。反映は GitHub Actions「ビジネスプロフィールの更新」で field=specialHours",
+  "note": "Google ビジネスプロフィールの特別営業時間。この一覧で丸ごと置き換わる（書いていない日は消える）。反映は GitHub Actions「ビジネスプロフィールの更新」で field=specialHours。2027 年の祝日（16 日）は 2026-12-29 に追加。2028 年分は 2027 年末に足す",
   "specialHours": {
     "specialHourPeriods": [
       {
@@ -85,6 +85,134 @@
           "hours": 13,
           "minutes": 0
         }
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 1,
+          "day": 11
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 2,
+          "day": 11
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 2,
+          "day": 23
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 3,
+          "day": 21
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 3,
+          "day": 22
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 4,
+          "day": 29
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 5,
+          "day": 3
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 5,
+          "day": 4
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 5,
+          "day": 5
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 7,
+          "day": 19
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 8,
+          "day": 11
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 9,
+          "day": 20
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 9,
+          "day": 23
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 10,
+          "day": 11
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 11,
+          "day": 3
+        },
+        "closed": true
+      },
+      {
+        "startDate": {
+          "year": 2027,
+          "month": 11,
+          "day": 23
+        },
+        "closed": true
       }
     ]
   }
