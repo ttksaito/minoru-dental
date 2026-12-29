@@ -4,21 +4,21 @@
 
   <url>
     <loc>https://www.minoru-dental.jp/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
     <loc>https://www.minoru-dental.jp/blog.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://www.minoru-dental.jp/hamigaki.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -53,6 +53,17 @@
     <image:image>
       <image:loc>https://www.minoru-dental.jp/blog/uploads/child-finishing-brushing-guide.png</image:loc>
       <image:title>子どもの仕上げ磨きはいつまで？年齢別の進め方とフッ素の量</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.minoru-dental.jp/blog/insurance-vs-private-dental/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.minoru-dental.jp/blog/uploads/insurance-vs-private-dental.png</image:loc>
+      <image:title>歯医者の保険診療と自費診療の違い｜仕組みと確認したいこと</image:title>
     </image:image>
   </url>
 
