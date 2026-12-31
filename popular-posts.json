@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "rangeDays": 90,
   "posts": [
     {
@@ -8,7 +8,7 @@
     },
     {
       "id": "year-end-dental-checklist",
-      "views": 8
+      "views": 12
     },
     {
       "id": "regular-checkup",
@@ -20,7 +20,7 @@
     },
     {
       "id": "sunday-dentist-higashimatsuyama",
-      "views": 4
+      "views": 5
     }
   ]
 }
